@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Fahmi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <footer>
+        <p>Hubungi saya: 
+            <a href="mailto:fahmidhiyaulhaq28@gmail.com">
+                fahmidhiyaulhaq28@gmail.com</a></p>
+        <p>GitHub: 
+            <a href="https://github.com/fahmidhiyaulhaq28-lab" target="_blank">
+                github.com/fahmidhiyaulhaq28-lab</a></p>
+    </footer>
+    
+    <h1>{{nama}}</h1>
+    
+    <h2 class="kiri">About Me</h2>
+    {% for paragraf in about_me %}
+    <p class="kiri">{{ paragraf }}</p>
+    {% endfor %}
+   
+    <h2 class="kiri">Education</h2>
+    {% for paragraf in education %}
+    <p class="kiri">{{ paragraf }}</p>
+    {% endfor %}
+
+    <h2 class="kiri">Skill</h2>
+    {% for paragraf in skill %}
+    <p class="kiri">{{ paragraf }}</p>
+    {% endfor %}
+
+    <h2 class="kiri">Experience</h2>
+    {% for paragraf in experience %}
+    <p class="kiri">{{ paragraf }}</p>
+    {% endfor %}
+
+     <ul>
+    {% for item in hobi %}
+        <li>{{ item }}</li>
+    {% endfor %}
+    </ul>
+    
+        <h2>Tanya Tentang Saya</h2>
+    <form action="/tanya" method="POST">
+        <label>Pilih topik:</label>
+        <select name="topik">
+            <option value="project">Project</option>
+            <option value="skill">Skill</option>
+            <option value="pengalaman">Pengalaman</option>
+        </select>
+        <button type="submit">Tanya</button>
+    </form>
+    {% if jawaban %}
+        <p>{{ jawaban }}</p>
+    {% endif %}
+    
+    <a href="/tentang">lihat project saya</a>
+</body>
+</html>

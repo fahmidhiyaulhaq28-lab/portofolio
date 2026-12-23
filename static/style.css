@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:wght@400;600;700&display=swap');
+
+body {
+    font-family: "saira", sans-serif;
+    text-align: center;
+    background: #06384D;
+    min-height: 100vh;
+    margin: 0;
+    padding: 60px 20px;
+    color: white;
+}
+
+h1 {
+    color: white;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #C9A24B;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 18px;
+    margin-top: 50px;
+}
+
+p {
+    font-size: 18px;
+    color: #D6E4EA;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+    border: 1px solid #C9A24B;
+    color: white;
+    padding: 8px 20px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+a {
+    display: inline-block;
+    background: #C9A24B;
+    color: #06384D;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+a:hover {
+    background: white;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #2A5A73;
+    border-radius: 10px;
+    width: 260px;
+    font-size: 16px;
+    background: #0A465E;
+    color: white;
+}
+
+button {
+    background: #C9A24B;
+    color: #06384D;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+.kiri {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+body {
+    animation: muncul 0.8s ease;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ccc;
+    text-align: center;
+}
